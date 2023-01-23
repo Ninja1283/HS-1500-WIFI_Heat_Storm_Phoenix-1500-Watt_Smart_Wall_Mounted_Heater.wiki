@@ -331,7 +331,7 @@ This will open your heater.yaml (or whatever you named your device) yaml configu
 
 ![Default heater.yaml](https://i.imgur.com/CE711To.png)
 
-Replace the contents of this file by pasting the contents of [heater.yaml](../blob/master/docs/heater.yaml) into this file. If you're using an ESP32 based chip, make sure you edit the `esp8266:` line accordingly, replacing it with the appropriate `esp32:` [configuration](https://esphome.io/components/esp32.html).
+Replace the contents of this file by pasting the contents of [heater.yaml](../blob/master/docs/heater.yaml) into this file. If you're using an ESP32 based chip, make sure you edit the `esp8266:` line accordingly, replacing it with the appropriate `esp32:` [configuration](https://esphome.io/components/esp32.html). If you're new to ESPHome, there is a full explanation of the yaml code [here](/ESPHome-yaml-Code-Explanation).
 
 ![Pasted yaml](https://i.imgur.com/95tjsSr.png)
 
