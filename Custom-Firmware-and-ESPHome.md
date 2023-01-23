@@ -6,6 +6,8 @@ While setting up a Tuya IoT Platform Account isn't strictly necessary for this s
 
 ## Tuya
 
+Like many Tuya IOT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second Wifi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Asssistant instance via Wifi. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first.
+
 ### Device ID
 
 Once you have your account setup and your devices added, select "Cloud" --> "Development" from the left menu:
