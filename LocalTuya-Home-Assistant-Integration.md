@@ -5,13 +5,13 @@ Additionally, you'll also need to know the following information about each devi
 - Host (Device IP Address on your local network)
 - Device ID
 - Protocol Version
-- DP IDs (in most cases, the Local Tuya Integration will automatically retreive these IDs for you, but you'll still need to know which DP ID corresponds to which command; ie DP #1 turns your device on/off, DP #2 sets the temperature, etc.)
+- DP IDs (in most cases, the Local Tuya Integration will automatically retrieve these IDs for you, but you'll still need to know which DP ID corresponds to which command; ie DP #1 turns your device on/off, DP #2 sets the temperature, etc.)
 
 ![Local Tuya Integration Setup Screen](https://i.imgur.com/1EhckPy.png)
 
 # Instructions
 
-Like many Tuya IOT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second Wifi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Asssistant instance via Wifi. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first.
+Like many Tuya IOT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second Wifi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Assistant instance via Wifi. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first.
 
 ## Device ID
 
@@ -61,7 +61,7 @@ Navigate to "Smart Home Device System" --> "Device Control" --> "Get Device Spec
 
 (Again, make sure you select the correct "Get Device Specification Attribute" menu option! There are two; the one you want has each word capitalized. The lower case version will not give you all the information you need in the next step!)
 
-This should return a JSON list of your DP IDs, with a code/descritpion, data type, and valid value range for each DP:
+This should return a JSON list of your DP IDs, with a code/description, data type, and valid value range for each DP:
 ```
 {
   "result": {
@@ -164,7 +164,7 @@ From the JSON data, we now have the following DPs mapped:
 |Set Temperature (°F)|temp\_set\_f|Integer|20|Int range (40-99)|
 |Current Temperature (°F)|temp\_current\_f|Integer|21|Int range (16-99)|
 
-As I noted earlier, this method tends to miss some of the DP IDs. If you follow second [link](https://www.zigbee2mqtt.io/advanced/support-new-devices/03_find_tuya_data_points.html) I posted at the beginning of this section, you can get the remaining DP IDs:
+As I noted earlier, this method tends to miss some of the DP IDs. If you follow the second [link](https://www.zigbee2mqtt.io/advanced/support-new-devices/03_find_tuya_data_points.html) I posted at the beginning of this section, you can get the remaining DP IDs:
 
 |Description|DP Code|Data Type|DP ID|Values|
 |:-|:-|:-|:-|:-|
@@ -187,7 +187,7 @@ As an example, the following string would turn on the heater every day at 0600h,
 
 I will be using this heater in conjunction with Home Assistant, so I will not need the standalone scheduling functionality, and will skip it for the sake of simplicity.
 
-Record these DP IDs and corresponding functions (or refer to this list) when setting up the Integration and mapping them to entities. There is also a full list (minus the "Week Program") on the [main page](/HS-1500-WIFI_Heat_Storm_Phoenix-1500-Watt_Smart_Wall_Mounted_Heater#dp-ids) of this Github.
+Record these DP IDs and corresponding functions (or refer to this list) when setting up the Integration and mapping them to entities. There is also a full list (minus the "Week Program") on the main page of this Github.
 
 # Configuring the Local Tuya Integration
 
