@@ -10,7 +10,7 @@ To set up this Integration, you'll need the following information:
 
 # Instructions
 
-## Open the API Explorer
+## Tuya IoT Acces ID and Secret
 
 Once you have your account setup and your devices added, select "Cloud" --> "Development" from the left menu:
 
@@ -25,3 +25,13 @@ If you are running the Official Tuya Integration, record your "Access ID" and "A
 Select the "Devices" tab at the far right:
 
 ![Devices](https://i.imgur.com/8RxniO2.png)
+
+# Configuring the Official Tuya Integration
+
+![Official Tuya Integration Setup Screen](https://i.imgur.com/kivCL4f.png)
+
+- Country = Your Country
+- Access ID = Access ID from above
+- Access Secret = Access Secret from above
+- Account = Email that you use to log in to the Tuya/SmartLife App (ie, not the email you used to set up the IoT Platform.
+- Password = Password that you use to log in to the Tuya/SmartLife App (ie, not the password you used to set up the IoT Platform.
