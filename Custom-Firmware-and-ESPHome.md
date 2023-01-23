@@ -391,15 +391,15 @@ You can edit the look of you grid card as you see fit, or paste in my yaml confi
 square: false
 columns: 1
 type: grid
-title: Garage Wall Heater
+title: Wall Heater
 cards:
   - type: thermostat
     entity: climate.heater_controls_f
   - type: entities
     entities:
-      - select.brightness
-      - switch.child_lock
-      - select.mode
+      - entity: select.heater_mode
+      - entity: select.heater_brightness
+      - entity: switch.heater_child_lock
 ```
 
 There are two climate entities you can choose from: one in °F and one in °C, aptly named climate.heater_controls_f/Heater Controls (F) and climate.heater_controls_c/Heater Controls (C), respectively. (Note that both cards will show up in whatever you have configured in HA as your default unit set, even though one is sending temperature data in °C, and one in °F.)
