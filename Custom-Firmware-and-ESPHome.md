@@ -168,15 +168,15 @@ I will be using this heater in conjunction with Home Assistant, so I will not ne
 
 Record these DP IDs and corresponding functions (or refer to this list) when configuring your ESPHome yaml and mapping them to components/entities. There is also a full list (minus the "Week Program") on the [main page](/HS-1500-WIFI_Heat_Storm_Phoenix-1500-Watt_Smart_Wall_Mounted_Heater#dp-ids) of this Github.
 
-# Hardware and Disassembly
+## Hardware and Disassembly
 
-## Product Information
+### Product Information
 
 The product in question is [this](https://heatstorm.com/collections/wall-heaters/products/phoenix-wifi-smart-heater) Wifi-enabled 1500W infrared heater. Product manual can be found [here](https://cdn.shopify.com/s/files/1/1873/7325/files/HS-1500PHX-WIFI_Manual-compressed.pdf).
 
 ![Heat Storm Phoenix Heater](https://i.imgur.com/CaoB4I4.jpg)
 
-## Disassembly
+### Disassembly
 
 Disassembly is relatively straightforward and will only require a #2 Phillips Screwdriver.
 Replacing the Tuya Wifi module, will require a soldering iron, flux, solder wick, solder, and either a hot air station, hotplate, or some semi-advanced soldering skills.
@@ -205,7 +205,7 @@ Disconnect the two cables. The smaller 2P cable unplugs at the Wifi board. The l
 
 ![Wifi/Touch Input Board Removed](https://i.imgur.com/mbE8Fls.jpg)
 
-## Replacing the Tuya Wifi Module
+### Replacing the Tuya Wifi Module
 
 The [WBR3 Tuya Wifi module](https://developer.tuya.com/en/docs/iot/wbr3-module-datasheet?id=K9dujs2k5nriy) is not compatible with ESPHome or Tasmota, and must be replaced with an Espressif module. You can use an ESP8266 based module like the ESP-12E or ESP-12F (main difference is just an upgraded Wifi antenna design on the 12F), or an ESP32 based module like the ESP-C3-12F or ESP-12H. I used an [ESP-12F](https://www.amazon.com/dp/B07YYLQJGN) for mine and [this](https://www.amazon.com/dp/B0BG2FBNLJ) burner board to make flashing easier, but any of the mentioned modules will work. If you do use an ESP32 based module, just make sure that you adjust your ESPHome yaml accordingly.
 
@@ -225,7 +225,7 @@ Wifi Module Comparison:
 
 ![Wifi Module Comparison](https://i.imgur.com/G8kqAn0.jpg)
 
-# Firmware: ESPHome
+## Firmware: ESPHome
 
 Once you have the Tuya module desoldered, you will need to flash the new Espressif module with your ESPHome yaml code before installing.
 
@@ -339,7 +339,7 @@ This will compile the necessary code from your yaml file and upload it to the ES
 
 ![Flashing the new ESP-12F module with ESPHome](https://i.imgur.com/ZoWq5dB.jpg)
 
-# Software/Frontend: Home Assistant
+## Software/Frontend: Home Assistant
 
 Now that you have your ESP chip configured and running your ESPHome firmware, I would highly recommend getting everything connected to Home Assistant before re-soldering it to the heater PCB. (It's much easier to troubleshoot if you have both Wifi and direct serial access in case you have any unforeseen issues.)
 
