@@ -6,7 +6,7 @@ While setting up a Tuya IoT Platform Account isn't strictly necessary for this s
 
 ## Tuya
 
-Like many Tuya IOT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second Wifi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Asssistant instance via Wifi. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first.
+Like many Tuya IOT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second Wifi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Assistant instance via Wifi. Since this device uses a secondary Tuya MCU, it is important that we map out the DP IDs before disassembly or flashing. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first. While you _**can**_ obtain the Tuya DP IDs from the ESPHome device log, that will not provide as much information as this method about what each DP does, value ranges, etc, so you will be stuck playing guess-and-check until everything works correctly.
 
 ### Device ID
 
@@ -42,7 +42,7 @@ Navigate to "Smart Home Device System" --> "Device Control" --> "Get Device Spec
 
 (Again, make sure you select the correct "Get Device Specification Attribute" menu option! There are two; the one you want has each word capitalized. The lower case version will not give you all the information you need in the next step!)
 
-This should return a JSON list of your DP IDs, with a code/descritpion, data type, and valid value range for each DP:
+This should return a JSON list of your DP IDs, with a code/description, data type, and valid value range for each DP:
 ```
 {
   "result": {
@@ -229,7 +229,7 @@ Wifi Module Comparison:
 
 ## Firmware: ESPHome
 
-Once you have the Tuya module desoldered, you will need to flash the new Espressif module with your ESPHome yaml code before installing.
+Once you have the Tuya module de-soldered, you will need to flash the new Espressif module with your ESPHome yaml code before installing.
 
 If you don't already have the ESPhome Integration installed in Home Assistant, you can install it following [these](https://esphome.io/guides/getting_started_hassio.html) steps. You'll also want to set up your secrets file if you have not done so already.
 
@@ -265,7 +265,7 @@ Select your USB Port:
 
 (Windows)
 
-If you are runing Windows or Mac, make sure you have the appropriate drivers installed for your USB to serial adapter:
+If you are running Windows or Mac, make sure you have the appropriate drivers installed for your USB to serial adapter:
 
 - CP2102: [Windows & Mac](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
 - CH342, CH343, CH9102: [Windows](https://www.wch.cn/downloads/CH343SER_ZIP.html), [Mac](https://www.wch.cn/downloads/CH343SER_ZIP.html)
