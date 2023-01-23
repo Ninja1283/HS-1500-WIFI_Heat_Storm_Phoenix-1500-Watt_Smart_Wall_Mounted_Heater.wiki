@@ -231,6 +231,8 @@ Wifi Module Comparison:
 
 Once you have the Tuya module de-soldered, you will need to flash the new Espressif module with your ESPHome yaml code before installing.
 
+### ESPHome Installation and Configuring Secrets
+
 If you don't already have the ESPhome Integration installed in Home Assistant, you can install it following [these](https://esphome.io/guides/getting_started_hassio.html) steps. You'll also want to set up your secrets file if you have not done so already.
 
 Once you have the Integration set up and running, open it up, and click on "Secrets" in the top right corner:
@@ -250,6 +252,8 @@ ota_password: "Password of your choosing for OTA Updates"
 # Device Keys
 heater_key: "Password of your choosing for API Encryption"
 ```
+
+### Provisioning and Adopting ESP Device
 
 Once that is completed, connect your ESP Module to your USB-Serial adapter and connect the USB adapter to your local PC. Using a Chromium-based browser (Chromium, Google Chrome, or Microsoft Edge) navigate to [ESPHome Web](https://web.esphome.io/) and click "Connect":
 
@@ -316,6 +320,8 @@ Once adoption is complete, you should get a "Configuration created" popup. Renam
 Once you get the "SUCCESS" message at the bottom of the logs, you can click "Close":
 
 ![Rename Device](https://i.imgur.com/GbtL7tJ.png)
+
+### ESPHome yaml Configuration
 
 This will close the logs and take you back to the main ESPHome Page. Find your newly created device, and click the "Edit" button:
 
