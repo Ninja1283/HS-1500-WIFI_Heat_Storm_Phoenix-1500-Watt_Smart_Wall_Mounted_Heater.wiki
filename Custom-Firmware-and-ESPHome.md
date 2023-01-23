@@ -168,7 +168,7 @@ As an example, the following string would turn on the heater every day at 0600h,
 
 I will be using this heater in conjunction with Home Assistant, so I will not need the standalone scheduling functionality, and will skip it for the sake of simplicity.
 
-Record these DP IDs and corresponding functions (or refer to this list) when configuring your ESPHome yaml and mapping them to components/entities. There is also a full list (minus the "Week Program") on the [main page](/HS-1500-WIFI_Heat_Storm_Phoenix-1500-Watt_Smart_Wall_Mounted_Heater#dp-ids) of this Github.
+Record these DP IDs and corresponding functions (or refer to this list) when configuring your ESPHome yaml and mapping them to components/entities. There is also a full list (minus the "Week Program") on the main page of this Github.
 
 ## Hardware and Disassembly
 
