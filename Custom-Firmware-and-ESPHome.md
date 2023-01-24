@@ -351,6 +351,8 @@ This will compile the necessary code from your yaml file and upload it to the ES
 
 Now that you have your ESP chip configured and running your ESPHome firmware, I would highly recommend getting everything connected to Home Assistant before re-soldering it to the heater PCB. (It's much easier to troubleshoot if you have both WiFi and direct serial access in case you have any unforeseen issues.)
 
+### ESPHome Integration
+
 You should have a New Device in your notifications. If not, just navigate to your HA Integrations Page, and click "Add Integration" in the lower right corner, and select "ESPHome":
 
 ![Add Integration](https://i.imgur.com/OQqSziX.png)
@@ -365,6 +367,8 @@ Select your "Area" and click "Finish":
 
 ![Location](https://i.imgur.com/kXi3B1c.png)
 
+### Device Page
+
 Now select your heater device from the ESPHome Integration list:
 
 ![Integration List](https://i.imgur.com/Q6dsxHZ.png)
@@ -378,6 +382,8 @@ This will take you to the Device Page:
 ![Device Page](https://i.imgur.com/uAEOZEG.png)
 
 (All of the entities should show up here, but none of the device data will populate, since the ESP chip is not connected to the heater.)
+
+### Lovelace Card
 
 If you want to add a card to your dashboard, you can click "Add to dashboard":
 
@@ -409,6 +415,8 @@ cards:
 ```
 
 There are two climate entities you can choose from: one in °F and one in °C, aptly named climate.heater_controls_f/Heater Controls (F) and climate.heater_controls_c/Heater Controls (C), respectively. (Note that both cards will show up in whatever you have configured in HA as your default unit set, even though one is sending temperature data in °C, and one in °F.)
+
+## Hardware Reassembly
 
 From here, you just need to solder the new chip to the PCB and reassemble the heater:
 ![ESP-12F MCU installed](https://i.imgur.com/BufziUu.jpg)
