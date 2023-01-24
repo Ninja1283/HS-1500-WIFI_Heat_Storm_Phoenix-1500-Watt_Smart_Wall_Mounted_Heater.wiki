@@ -12,7 +12,7 @@
 
 <details><summary>
   
-### [Tuya Home Assistant Integration](Official-Home-Assistant-Tuya-Integration)
+### [Tuya HA Integration](Official-Home-Assistant-Tuya-Integration)
 </summary><blockquote>
 <details><summary>
 
@@ -27,7 +27,7 @@
 
 <details><summary>
 
-### [LocalTuya Home Assistant Integration](LocalTuya-Home-Assistant-Integration)
+### [LocalTuya HA Integration](LocalTuya-Home-Assistant-Integration)
 </summary><blockquote>
 <details><summary>
 
