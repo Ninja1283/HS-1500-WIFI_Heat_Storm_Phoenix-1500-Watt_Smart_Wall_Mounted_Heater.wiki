@@ -418,7 +418,13 @@ There are two climate entities you can choose from: one in °F and one in °C, a
 
 ## Hardware Reassembly
 
+### Replacing the Tuya WiFi Module
+
 From here, you just need to solder the new chip to the PCB and reassemble the heater:
 ![ESP-12F MCU installed](https://i.imgur.com/BufziUu.jpg)
+
+### Reassembly
+
+Once the new ESP Module is soldered in place, reconnect the two cables to the WiFi/touch input board, and reassemble the heater. If you need any refreshers, just follow the [[Disassembly]] section in reverse!
 
 Once you have everything reassembled, check the device logs in ESPHome, and the device page in Home Assistant to make sure everything is working and reporting values correctly.
