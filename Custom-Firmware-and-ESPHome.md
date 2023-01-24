@@ -1,3 +1,5 @@
+# Background
+
 If you want to unlock the full potential of your device, and customize it however you see fit, both the previously linked Tasmota and ESPHome projects will allow you to do this. (For the purpose of this project, I'll be using ESPHome, but Tasmota is another option that will work.) Basically, you will replace the stock Tuya firmware running on your device, and add it to Home Assistant using the ESPHome Integration.
 
 While setting up a Tuya IoT Platform Account isn't strictly necessary for this setup, you will still need to know your device DP IDs, and which controls they are mapped to, so setting up a Tuya account does make this this process easier by taking out all of the guesswork.
@@ -6,7 +8,7 @@ While setting up a Tuya IoT Platform Account isn't strictly necessary for this s
 
 ## Tuya
 
-Like many Tuya IOT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second Wifi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Assistant instance via Wifi. Since this device uses a secondary Tuya MCU, it is important that we map out the DP IDs before disassembly or flashing. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first. While you _**can**_ obtain the Tuya DP IDs from the ESPHome device log, that will not provide as much information as this method about what each DP does, value ranges, etc, so you will be stuck playing guess-and-check until everything works correctly.
+Like many Tuya IoT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second WiFi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Assistant instance via WiFi. Since this device uses a secondary Tuya MCU, it is important that we map out the DP IDs before disassembly or flashing. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first. While you _**can**_ obtain the Tuya DP IDs from the ESPHome device log, that will not provide as much information as this method about what each DP does, value ranges, etc, so you will be stuck playing guess-and-check until everything works correctly.
 
 ### Device ID
 
@@ -174,14 +176,14 @@ Record these DP IDs and corresponding functions (or refer to this list) when con
 
 ### Product Information
 
-The product in question is [this](https://heatstorm.com/collections/wall-heaters/products/phoenix-wifi-smart-heater) Wifi-enabled 1500W infrared heater. Product manual can be found [here](https://cdn.shopify.com/s/files/1/1873/7325/files/HS-1500PHX-WIFI_Manual-compressed.pdf).
+The product in question is [this](https://heatstorm.com/collections/wall-heaters/products/phoenix-wifi-smart-heater) WiFi-enabled 1500W infrared heater. Product manual can be found [here](https://cdn.shopify.com/s/files/1/1873/7325/files/HS-1500PHX-WIFI_Manual-compressed.pdf).
 
 ![Heat Storm Phoenix Heater](https://i.imgur.com/CaoB4I4.jpg)
 
 ### Disassembly
 
 Disassembly is relatively straightforward and will only require a #2 Phillips Screwdriver.
-Replacing the Tuya Wifi module, will require a soldering iron, flux, solder wick, solder, and either a hot air station, hotplate, or some semi-advanced soldering skills.
+Replacing the Tuya WiFi module, will require a soldering iron, flux, solder wick, solder, and either a hot air station, hotplate, or some semi-advanced soldering skills.
 
 Start by flipping the unit over and removing the (12) screws securing the clamshell enclosure together:
 
@@ -195,37 +197,37 @@ Carefully separate the two case halves and lay them out flat, taking care not to
 
 ![Case Opened](https://i.imgur.com/VI3YjrI.jpg)
 
-The Wifi module is installed in the touch panel on the front panel, and secured with two screws:
+The WiFi module is installed in the touch panel on the front panel, and secured with two screws:
 
-![Wifi/Touch Input Board Location](https://i.imgur.com/E61hDrj.jpg)
+![WiFi/Touch Input Board Location](https://i.imgur.com/E61hDrj.jpg)
 
-Once the two screws are removed, the WBR3 Wifi module is clearly visible:
+Once the two screws are removed, the WBR3 WiFi module is clearly visible:
 
-![Wifi/Touch Input Board](https://i.imgur.com/NrOuuPm.jpg)
+![WiFi/Touch Input Board](https://i.imgur.com/NrOuuPm.jpg)
 
-Disconnect the two cables. The smaller 2P cable unplugs at the Wifi board. The larger 8P unplugs at the power board:
+Disconnect the two cables. The smaller 2P cable unplugs at the WiFi board. The larger 8P unplugs at the power board:
 
-![Wifi/Touch Input Board Removed](https://i.imgur.com/mbE8Fls.jpg)
+![WiFi/Touch Input Board Removed](https://i.imgur.com/mbE8Fls.jpg)
 
-### Replacing the Tuya Wifi Module
+### Replacing the Tuya WiFi Module
 
-The [WBR3 Tuya Wifi module](https://developer.tuya.com/en/docs/iot/wbr3-module-datasheet?id=K9dujs2k5nriy) is not compatible with ESPHome or Tasmota, and must be replaced with an Espressif module. You can use an ESP8266 based module like the ESP-12E or ESP-12F (main difference is just an upgraded Wifi antenna design on the 12F), or an ESP32 based module like the ESP-C3-12F or ESP-12H. I used an [ESP-12F](https://www.amazon.com/dp/B07YYLQJGN) for mine and [this](https://www.amazon.com/dp/B0BG2FBNLJ) burner board to make flashing easier, but any of the mentioned modules will work. If you do use an ESP32 based module, just make sure that you adjust your ESPHome yaml accordingly.
+The [WBR3 Tuya WiFi module](https://developer.tuya.com/en/docs/iot/wbr3-module-datasheet?id=K9dujs2k5nriy) is not compatible with ESPHome or Tasmota, and must be replaced with an Espressif module. You can use an ESP8266 based module like the ESP-12E or ESP-12F (main difference is just an upgraded WiFi antenna design on the 12F), or an ESP32 based module like the ESP-C3-12F or ESP-12H. I used an [ESP-12F](https://www.amazon.com/dp/B07YYLQJGN) for mine and [this](https://www.amazon.com/dp/B0BG2FBNLJ) burner board to make flashing easier, but any of the mentioned modules will work. If you do use an ESP32 based module, just make sure that you adjust your ESPHome yaml accordingly.
 
-[Blakadder](https://blakadder.com/replace-tuya-esp12/) has a good guide on the steps involved to replace a Wifi module.
+[Blakadder](https://blakadder.com/replace-tuya-esp12/) has a good guide on the steps involved to replace a WiFi module.
 
-For a small board like this with very few through-hole components in the area, I think using a hotplate is the easiest way to de-solder and remove the old Tuya module. You can get a nice commercial version like the [MHP30 on Amazon](https://www.amazon.com/gp/product/B08P5MLGYG) for ~$110, or on AliExpress for ~$20 cheaper. If you're on a budget, you can find a basic hotplate like [this](https://www.amazon.com/dp/B07W1ZZH8T) for under $15, or [build your own](https://github.com/AfterEarthLTD/Solder-Reflow-Plate) for ~$25.
+For a small board like this with very few through-hole components in the area, I think using a hotplate is the easiest way to de-solder and remove the old Tuya module. You can get a nice commercial version like the [MHP30 on Amazon](https://www.amazon.com/gp/product/B08P5MLGYG) for ~$110, or on Ali Express for ~$20 cheaper. If you're on a budget, you can find a basic hotplate like [this](https://www.amazon.com/dp/B07W1ZZH8T) for under $15, or [build your own](https://github.com/AfterEarthLTD/Solder-Reflow-Plate) for ~$25.
 
 Closeup of the WBR3 MCU:
 
 ![Closeup of the WBR3 MCU](https://i.imgur.com/bFnpjhT.jpg)
 
-Tuya Wifi MCU Removed:
+Tuya WiFi MCU Removed:
 
-![Tuya Wifi MCU Removed](https://i.imgur.com/MZkHu4f.jpg)
+![Tuya WiFi MCU Removed](https://i.imgur.com/MZkHu4f.jpg)
 
-Wifi Module Comparison:
+WiFi Module Comparison:
 
-![Wifi Module Comparison](https://i.imgur.com/G8kqAn0.jpg)
+![WiFi Module Comparison](https://i.imgur.com/G8kqAn0.jpg)
 
 ## Firmware: ESPHome
 
@@ -233,7 +235,7 @@ Once you have the Tuya module de-soldered, you will need to flash the new Espres
 
 ### ESPHome Installation and Configuring Secrets
 
-If you don't already have the ESPhome Integration installed in Home Assistant, you can install it following [these](https://esphome.io/guides/getting_started_hassio.html) steps. You'll also want to set up your secrets file if you have not done so already.
+If you don't already have the ESPHome Integration installed in Home Assistant, you can install it following [these](https://esphome.io/guides/getting_started_hassio.html) steps. You'll also want to set up your secrets file if you have not done so already.
 
 Once you have the Integration set up and running, open it up, and click on "Secrets" in the top right corner:
 
@@ -287,11 +289,11 @@ Click "Close"
 
 ![Close](https://i.imgur.com/Q3P6AkW.png)
 
-This will bring up a new popup. Select "Connect to Wifi" and enter your credentials:
+This will bring up a new popup. Select "Connect to WiFi" and enter your credentials:
 
 ![Connect to Wifi](https://i.imgur.com/77MfQrZ.png)
 
-If you get a serial error, you can manually configure your Wifi credentials by clicking the three dots and selecting "Configure Wifi":
+If you get a serial error, you can manually configure your WiFi credentials by clicking the three dots and selecting "Configure WiFi":
 
 ![Manual Connect to Wifi](https://i.imgur.com/30Cf65B.png)
 
@@ -299,7 +301,7 @@ This should give you a "Provisioned!" message. Click "Close":
 
 ![Provisioned](https://i.imgur.com/N1NbEkL.png)
 
-Click on "Logs". If they are blank like this, click "Reset Device", wait for it to connect to Wifi, and click "Close":
+Click on "Logs". If they are blank like this, click "Reset Device", wait for it to connect to WiFi, and click "Close":
 
 ![Reset Device](https://i.imgur.com/bpyRF4O.png)
 
@@ -349,7 +351,7 @@ This will compile the necessary code from your yaml file and upload it to the ES
 
 ## Software/Frontend: Home Assistant
 
-Now that you have your ESP chip configured and running your ESPHome firmware, I would highly recommend getting everything connected to Home Assistant before re-soldering it to the heater PCB. (It's much easier to troubleshoot if you have both Wifi and direct serial access in case you have any unforeseen issues.)
+Now that you have your ESP chip configured and running your ESPHome firmware, I would highly recommend getting everything connected to Home Assistant before re-soldering it to the heater PCB. (It's much easier to troubleshoot if you have both WiFi and direct serial access in case you have any unforeseen issues.)
 
 You should have a New Device in your notifications. If not, just navigate to your HA Integrations Page, and click "Add Integration" in the lower right corner, and select "ESPHome":
 
