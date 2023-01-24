@@ -207,7 +207,7 @@ Disconnect the two cables. The smaller 2P cable unplugs at the WiFi board. The l
 
 ![WiFi/Touch Input Board Removed](https://i.imgur.com/mbE8Fls.jpg)
 
-### Replacing the Tuya WiFi Module
+### De-soldering the Tuya WiFi Module
 
 The [WBR3 Tuya WiFi module](https://developer.tuya.com/en/docs/iot/wbr3-module-datasheet?id=K9dujs2k5nriy) is not compatible with ESPHome or Tasmota, and must be replaced with an Espressif module. You can use an ESP8266 based module like the ESP-12E or ESP-12F (main difference is just an upgraded WiFi antenna design on the 12F), or an ESP32 based module like the ESP-C3-12F or ESP-12H. I used an [ESP-12F](https://www.amazon.com/dp/B07YYLQJGN) for mine and [this](https://www.amazon.com/dp/B0BG2FBNLJ) burner board to make flashing easier, but any of the mentioned modules will work. If you do use an ESP32 based module, just make sure that you adjust your ESPHome yaml accordingly.
 
