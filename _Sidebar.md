@@ -23,7 +23,7 @@
 </blockquote></details>
 
 <details><summary><a href="./Custom-Firmware-and-ESPHome">Custom Firmware and ESPHome</a></summary><blockquote>
-<details><summary><a href="./Custom-Firmware-and-ESPHome#instructions">Instructions</a></summary><blockquote>
+<details open><summary><a href="./Custom-Firmware-and-ESPHome#instructions">Instructions</a></summary><blockquote>
 <details><summary><a href="./Custom-Firmware-and-ESPHome#tuya">Tuya</a></summary><blockquote>
 
   - <a href="./Custom-Firmware-and-ESPHome#device-id">Device ID</a>
@@ -41,7 +41,7 @@
   - <a href="./Custom-Firmware-and-ESPHome#esphome-installation-and-configuring-secrets">ESPHome Installation and Configuring Secrets</a>
   - <a href="./Custom-Firmware-and-ESPHome#provisioning-and-adopting-esp-device">Provisioning and Adopting ESP Device</a>
   - <a href="./Custom-Firmware-and-ESPHome#esphome-yaml-configuration">ESPHome yaml Configuration</a>
-<details><summary><a href="./ESPHome-yaml-Code-Explanation">ESPHome yaml Code Explanation</a>
+<details open><summary><a href="./ESPHome-yaml-Code-Explanation">ESPHome yaml Code Explanation</a>
 </summary><blockquote>
 
   - <a href="./ESPHome-yaml-Code-Explanation#substitutions">Substitutions</a>
