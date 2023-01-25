@@ -1,113 +1,74 @@
 # Navigation
 
-<details><summary>
+<details><summary><a href="../">Home</a></summary>
 
-### [[Home]]
-</summary>
-
-- #### [Introduction](Home#introduction)
-- #### [Background](Home#background)
-- #### [Integration Options](Home#integration-options)
+  - <a href="..#introduction">Introduction</a>
+  - <a href="..#background">Background</a>
+  - <a href="..#integration-options">Integration Options</a>
 </details>
-
-<details><summary>
-  
-### [Tuya HA Integration](Official-Home-Assistant-Tuya-Integration)
-</summary><blockquote>
-<details><summary>
-
-#### [Instructions](Official-Home-Assistant-Tuya-Integration#instructions)
-</summary><blockquote>
-
-- [Tuya IoT Acces ID and Secret](Official-Home-Assistant-Tuya-Integration#tuya-iot-acces-id-and-secret)
+<details><summary><a href="../Official-Home-Assistant-Tuya-Integration">Tuya Home Assistant Integration</a></summary><blockquote>
+<details><summary><a href="../Official-Home-Assistant-Tuya-Integration#instructions">Instructions</a></summary><blockquote>
+<a href="../Official-Home-Assistant-Tuya-Integration#tuya-iot-acces-id-and-secret">Tuya IoT Acces ID and Secret</a>
 </blockquote></details>
+<a href="../Official-Home-Assistant-Tuya-Integration#configuring-the-official-tuya-integration">Configuring the Tuya Integration</a></blockquote></details>
 
-#### [Configuring the Tuya Integration](Official-Home-Assistant-Tuya-Integration#configuring-the-official-tuya-integration)
-</blockquote></details>
+<details><summary><a href="../LocalTuya-Home-Assistant-Integration">LocalTuya Home Assistant Integration</a></summary><blockquote>
+<details><summary><a href="../LocalTuya-Home-Assistant-Integration#instructions">Instructions</a></summary><blockquote>
 
-<details><summary>
-
-### [LocalTuya HA Integration](LocalTuya-Home-Assistant-Integration)
-</summary><blockquote>
-<details><summary>
-
-#### [Instructions](LocalTuya-Home-Assistant-Integration#instructions)
-</summary><blockquote>
-
-  - ##### [Device ID](LocalTuya-Home-Assistant-Integration#device-id)
-
-  - ##### [Local Key](LocalTuya-Home-Assistant-Integration#local-key)
-
-  - ##### [Data Point (DP) IDs](LocalTuya-Home-Assistant-Integration#data-point-dp-ids)
+  - <a href="../LocalTuya-Home-Assistant-Integration#device-id">Device ID</a>
+  - <a href="../LocalTuya-Home-Assistant-Integration#local-key">Local Key</a>
+  - <a href="../LocalTuya-Home-Assistant-Integration#data-point-dp-ids">Data Point (DP) IDs</a>
   </blockquote></details>
-
-#### [Configuring the Local Tuya Integration](LocalTuya-Home-Assistant-Integration#configuring-the-local-tuya-integration)
+<a href="../LocalTuya-Home-Assistant-Integration#data-point-dp-ids#configuring-the-local-tuya-integration">Configuring the Local Tuya Integration</a>
 </blockquote></details>
 
-<details><summary>
-  
-### [Custom Firmware and ESPHome](Custom-Firmware-and-ESPHome)
-</summary><blockquote>
-<details><summary>
+<details><summary><a href="../Custom-Firmware-and-ESPHome">Custom Firmware and ESPHome</a></summary><blockquote>
+<details><summary><a href="../Custom-Firmware-and-ESPHome#instructions">Instructions</a></summary><blockquote>
+<details><summary><a href="../Custom-Firmware-and-ESPHome#tuya">Tuya</a></summary><blockquote>
 
-#### [Tuya](Custom-Firmware-and-ESPHome#tuya)
-</summary><blockquote>
-
-- ##### [Device ID](Custom-Firmware-and-ESPHome#device-id)
-- ##### [Data Point (DP) IDs](Custom-Firmware-and-ESPHome#data-point-dp-ids)
+  - <a href="../Custom-Firmware-and-ESPHome#device-id">Device ID</a>
+  - <a href="../Custom-Firmware-and-ESPHome#data-point-dp-ids">Data Point (DP) IDs</a>
 </blockquote></details>
-<details><summary>
 
-#### [Hardware and Disassembly](Custom-Firmware-and-ESPHome#hardware-and-disassembly)
-</summary><blockquote>
+<details><summary><a href="../Custom-Firmware-and-ESPHome#hardware-and-disassembly">Hardware and Disassembly</a></summary><blockquote>
 
-- ##### [Product Information](Custom-Firmware-and-ESPHome#product-information)
-- ##### [Disassembly](Custom-Firmware-and-ESPHome#disassembly)
-- ##### [De-soldering the Tuya Wifi Module](Custom-Firmware-and-ESPHome#de-soldering-the-tuya-wifi-module)
+  - <a href="../Custom-Firmware-and-ESPHome#product-information">Product Information</a>
+  - <a href="../Custom-Firmware-and-ESPHome#disassembly">Disassembly</a>
+  - <a href="../Custom-Firmware-and-ESPHome#de-soldering-the-tuya-wifi-module">De-soldering the Tuya Wifi Module</a>
 </blockquote></details>
-<details><summary>
+<details><summary><a href="../Custom-Firmware-and-ESPHome#firmware-esphome">Firmware: ESPHome</a></summary><blockquote>
 
-#### [Firmware: ESPHome](Custom-Firmware-and-ESPHome#firmware-esphome)
+  - <a href="../Custom-Firmware-and-ESPHome#esphome-installation-and-configuring-secrets">ESPHome Installation and Configuring Secrets</a>
+  - <a href="../Custom-Firmware-and-ESPHome#provisioning-and-adopting-esp-device">Provisioning and Adopting ESP Device</a>
+  - <a href="../Custom-Firmware-and-ESPHome#esphome-yaml-configuration ESPHome yaml">Configuration</a>
+<details><summary><a href="../ESPHome-yaml-Code-Explanation">ESPHome yaml Code Explanation</a>
 </summary><blockquote>
 
-- ##### [ESPHome Installation and Configuring Secrets](Custom-Firmware-and-ESPHome#esphome-installation-and-configuring-secrets)
-- ##### [Provisioning and Adopting ESP Device](Custom-Firmware-and-ESPHome#provisioning-and-adopting-esp-device)
-- ##### [ESPHome yaml Configuration](Custom-Firmware-and-ESPHome#esphome-yaml-configuration)
-<details><summary>
-
-##### [ESPHome yaml Code Explanation](ESPHome-yaml-Code-Explanation)
-</summary><blockquote>
-
-- ###### [Substitutions](ESPHome-yaml-Code-Explanation#substitutions)
-- ###### [ESPHome Core Information](ESPHome-yaml-Code-Explanation#esphome-core-information)
-- ###### [Platform and Board](ESPHome-yaml-Code-Explanation#platform-and-board)
-- ###### [Logger](ESPHome-yaml-Code-Explanation#logger)
-- ###### [Home Assistant API](ESPHome-yaml-Code-Explanation#home-assistant-api)
-- ###### [OTA](ESPHome-yaml-Code-Explanation#ota)
-- ###### [Wifi & Captive Portal](ESPHome-yaml-Code-Explanation#wifi--captive-portal)
-- ###### [UART communication with Tuya MCU](ESPHome-yaml-Code-Explanation#uart-communication-with-tuya-mcu)
-- ###### [Tuya MCU Component](ESPHome-yaml-Code-Explanation#tuya-mcu-component)
-- ###### [Climate Components](ESPHome-yaml-Code-Explanation#climate-components)
-- ###### [Switch Component](ESPHome-yaml-Code-Explanation#switch-component)
-- ###### [Select Components](ESPHome-yaml-Code-Explanation#select-components)
-- ###### [Sensor Components](ESPHome-yaml-Code-Explanation#sensor-components)
+  - <a href="../ESPHome-yaml-Code-Explanation#substitutions">Substitutions</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#esphome-core-information">ESPHome Core Information</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#platform-and-board">Platform and Board</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#logger">Logger</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#home-assistant-api">Home Assistant API</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#ota">OTA</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#wifi--captive-portal">Wifi & Captive Portal</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#uart-communication-with-tuya-mcu">UART communication with Tuya MCU</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#tuya-mcu-component">Tuya MCU Component</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#climate-components">Climate Components</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#switch-component">Switch Component</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#select-components">Select Components</a>
+  - <a href="../ESPHome-yaml-Code-Explanation#sensor-components">Sensor Components</a>
 </blockquote></details>
 </blockquote></details>
-<details><summary>
-
-#### [Software/Frontend: Home Assistant](Custom-Firmware-and-ESPHome#softwarefrontend-home-assistant)
+<details><summary><a href="../Custom-Firmware-and-ESPHome#softwarefrontend-home-assistant">Software/Frontend: Home Assistant</a>
 </summary><blockquote>
 
-- ##### [ESPHome Integration](Custom-Firmware-and-ESPHome#esphome-integration)
-- ##### [Device Page](Custom-Firmware-and-ESPHome#device-page)
-- ##### [Lovelace Card](Custom-Firmware-and-ESPHome#lovelace-card)
+  - <a href="../Custom-Firmware-and-ESPHome#esphome-integration">ESPHome Integration</a>
+  - <a href="../Custom-Firmware-and-ESPHome#device-page">Device Page</a>
+  - <a href="../Custom-Firmware-and-ESPHome#lovelace-card">Lovelace Card</a>
 </blockquote></details>
-<details><summary>
+<details><summary><a href="../Custom-Firmware-and-ESPHome#hardware-reassembly">Hardware Reassembly</a></summary><blockquote>
 
-#### [Hardware Reassembly](Custom-Firmware-and-ESPHome#hardware-reassembly)
-</summary><blockquote>
-
-- ##### [Replacing the Tuya WiFi Module](Custom-Firmware-and-ESPHome#replacing-the-tuya-wifi-module)
-- ##### [Reassembly](Custom-Firmware-and-ESPHome#reassembly)
+  - <a href="../Custom-Firmware-and-ESPHome#replacing-the-tuya-wifi-module">Replacing the Tuya WiFi Module</a>
+  - <a href="../Custom-Firmware-and-ESPHome#reassembly">Reassembly</a>
 </blockquote></details>
 </blockquote></details>
