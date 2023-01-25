@@ -40,7 +40,7 @@
 
   - <a href="./Custom-Firmware-and-ESPHome#esphome-installation-and-configuring-secrets">ESPHome Installation and Configuring Secrets</a>
   - <a href="./Custom-Firmware-and-ESPHome#provisioning-and-adopting-esp-device">Provisioning and Adopting ESP Device</a>
-  - <a href="./Custom-Firmware-and-ESPHome#esphome-yaml-configuration ESPHome yaml">Configuration</a>
+  - <a href="./Custom-Firmware-and-ESPHome#esphome-yaml-configuration">ESPHome yaml Configuration</a>
 <details><summary><a href="./ESPHome-yaml-Code-Explanation">ESPHome yaml Code Explanation</a>
 </summary><blockquote>
 
