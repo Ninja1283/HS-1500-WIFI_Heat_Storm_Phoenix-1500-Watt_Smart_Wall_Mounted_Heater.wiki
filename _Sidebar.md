@@ -19,7 +19,7 @@
   - <a href="./LocalTuya-Home-Assistant-Integration#local-key">Local Key</a>
   - <a href="./LocalTuya-Home-Assistant-Integration#data-point-dp-ids">Data Point (DP) IDs</a>
   </blockquote></details>
-<a href="./LocalTuya-Home-Assistant-Integration#data-point-dp-ids#configuring-the-local-tuya-integration">Configuring the Local Tuya Integration</a>
+<a href="./LocalTuya-Home-Assistant-Integration#configuring-the-local-tuya-integration">Configuring the Local Tuya Integration</a>
 </blockquote></details>
 
 <details><summary><a href="./Custom-Firmware-and-ESPHome">Custom Firmware and ESPHome</a></summary><blockquote>
