@@ -274,6 +274,7 @@ If you are running Windows or Mac, make sure you have the appropriate drivers in
 - CP2102: [Windows & Mac](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
 - CH342, CH343, CH9102: [Windows](https://www.wch.cn/downloads/CH343SER_ZIP.html), [Mac](https://www.wch.cn/downloads/CH343SER_ZIP.html)
 - CH340, CH341: [Windows](https://www.wch.cn/downloads/CH341SER_ZIP.html), [Mac](https://www.wch.cn/downloads/CH341SER_MAC_ZIP.html)
+- FTDI VCP: [Windows](https://ftdichip.com/drivers/vcp-drivers/)
 
 Once you are connected, you will be returned back to the "ESP Device" page. Click "Prepare for first use":
 
