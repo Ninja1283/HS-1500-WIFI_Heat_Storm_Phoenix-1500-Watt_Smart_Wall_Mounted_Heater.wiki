@@ -28,7 +28,7 @@ This block defines the ESPHome Device Name and Comment that will show up in HA:
 esp8266:
   board: esp12e
 ```
-This block defines the platform and board. There isn't a `12f` board option, but the 12e is a pin-compatible option that can be used in its place.
+This block defines the platform and board. There isn't a `12f` [option](https://registry.platformio.org/platforms/platformio/espressif8266/boards), but the `12e` is a pin-compatible option that can be used in its place.
 
 ## Logger:
 
