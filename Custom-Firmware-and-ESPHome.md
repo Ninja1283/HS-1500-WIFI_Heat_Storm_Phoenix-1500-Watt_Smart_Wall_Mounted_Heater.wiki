@@ -1,12 +1,14 @@
 If you want to unlock the full potential of your device, and customize it however you see fit, both the previously linked Tasmota and ESPHome projects will allow you to do this. (For the purpose of this project, I'll be using ESPHome, but Tasmota is another option that will work.) Basically, you will replace the stock Tuya firmware running on your device, and add it to Home Assistant using the ESPHome Integration.
 
+If you already know what you're doing and just want to jump to the yaml, click [here.](../blob/master/docs/heater.yaml)
+
 While setting up a Tuya IoT Platform Account isn't strictly necessary for this setup, you will still need to know your device DP IDs, and which controls they are mapped to, so setting up a Tuya account does make this this process easier by taking out all of the guesswork.
 
 # Instructions
 
 ## Tuya
 
-Like many Tuya IoT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second WiFi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Assistant instance via WiFi. Since this device uses a secondary Tuya MCU, it is important that we map out the DP IDs before disassembly or flashing. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first. While you _**can**_ obtain the Tuya DP IDs from the ESPHome device log, that will not provide as much information as this method about what each DP does, value ranges, etc, so you will be stuck playing guess-and-check until everything works correctly.
+Like many Tuya IoT devices, this unit has one Tuya MCU to handle the actual machine operation, and a second WiFi MCU to handle wireless duties, communicating back and forth to the main MCU via serial, and to the Tuya cloud servers or your local Home Assistant instance via WiFi. Since this device uses a secondary Tuya MCU, it is important that we map out the DP IDs before disassembly or flashing. Regardless of whether you plan on going with the LocalTuya or ESPHome/Tasmota options, you'll need to get some information first. While you _**can**_ obtain the Tuya DP IDs from the ESPHome device log or even by directly monitoring the Tx/Rx lines of the Tuya module to intercept traffic with an FTDI module, neither option will provide as much information as the following method about what each DP does, value ranges, etc, so you will be stuck playing guess-and-check until everything works correctly.
 
 ### Device ID
 
