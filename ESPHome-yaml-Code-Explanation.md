@@ -7,7 +7,7 @@ Below is block by block breakdown of the yaml code.
 substitutions:
   display_name: heater
   upper_display_name: Heater
-  comment: Heat Storm HS-1500-WIFI 1500W Heater
+  comment: "Heat Storm HS-1500-WIFI 1500W Heater"
 ```
 This block defines substitutions. Anywhere in the code where `${display_name}`, `${upper_display_name}` or `${comment}` are used, they are replaced with the corresponding string.
 
@@ -28,7 +28,7 @@ This block defines the ESPHome Device Name and Comment that will show up in HA:
 esp8266:
   board: esp12e
 ```
-This block defines the platform and board.
+This block defines the platform and board. There isn't a `12f` board option, but the 12e is a pin-compatible option that can be used in its place.
 
 ## Logger:
 
@@ -106,7 +106,7 @@ This block enables the Tuya MCU Component, and defines an ID to use in lambda ca
 climate:
   - platform: tuya
     id: climate_c
-    name: ${upper_display_name} Controls (°C)
+    name: "${upper_display_name} Controls (°C)"
     switch_datapoint: 1
     target_temperature_datapoint: 2
     current_temperature_datapoint: 3
@@ -117,7 +117,7 @@ climate:
       temperature_step: 1.0
   - platform: tuya
     id: climate_f
-    name: ${upper_display_name} Controls (°F)
+    name: "${upper_display_name} Controls (°F)"
     switch_datapoint: 1
     target_temperature_datapoint: 20
     current_temperature_datapoint: 21
@@ -134,9 +134,9 @@ This block defines the two climate components (one for °C, and one for °F), an
 
 ```
 switch:
-  - platform: "tuya"
+  - platform: tuya
     id: lock
-    name: ${upper_display_name} Child Lock
+    name: "${upper_display_name} Child Lock"
     icon: "mdi:account-lock-outline"
     switch_datapoint: 7
     inverted: true
@@ -154,7 +154,7 @@ Note the `inverted: true` line, indicating that a DP 7 value of 0 will actually 
 select:
   - platform: tuya
     id: mode
-    name: ${upper_display_name} Mode
+    name: "${upper_display_name} Mode"
     icon: "mdi:fan-auto"
     enum_datapoint: 4
     options:
@@ -164,7 +164,7 @@ select:
     optimistic: true
   - platform: tuya
     id: brightness
-    name: ${upper_display_name} Brightness
+    name: "${upper_display_name} Brightness"
     icon: "mdi:brightness-percent"
     enum_datapoint: 5
     options:
@@ -175,7 +175,7 @@ select:
     optimistic: true
   - platform: "tuya"
     id: temp_unit_convert
-    name: ${upper_display_name} Temperature Units
+    name: "${upper_display_name} Temperature Units"
     icon: "mdi:temperature-celsius"
     enum_datapoint: 19
     options:
@@ -185,7 +185,7 @@ select:
 
 This block maps the three enum Data Points 4, 5 and 19 to the three select entities for choosing the Auto/Low/High mode of operation, the screen brightness, and the units to display on the device, respectively.
 
-For example, setting the heater_mode to Auto in the HA frontend will send a value of 0 to DP 4, and set the heater mode to Auto.
+For example, setting the `heater_brightness` select entity to `50%` using the HA frontend/call service will send a value of `2` to DP 5, and set the screen brightness accordingly.
 
 If you want more information on how the Auto/Low/High modes work, there is an explanation on the second page in the [manual](https://cdn.shopify.com/s/files/1/1873/7325/files/HS-1500PHX-WIFI_Manual-compressed.pdf).
 
@@ -194,9 +194,9 @@ If you want more information on how the Auto/Low/High modes work, there is an ex
 ```
 # Sensors
 binary_sensor:
-  - platform: "tuya"
+  - platform: tuya
     id: fault
-    name: ${upper_display_name} Fault Alarm
+    name: "${upper_display_name} Fault Alarm"
     sensor_datapoint: 13
     icon: "mdi:alert-outline"
     device_class: "problem"
